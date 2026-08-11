@@ -1,0 +1,94 @@
+ABC FORMULATIONS LTD.
+Unit 7, Phase II Industrial Estate, Taloja, Navi Mumbai - 410208
+Tel: +91 22 6789 1234 | quality@abcformulations.com
+
+FORMAL QUALITY COMPLAINT REPORT
+
+Complaint Reference: CC-2026-00154 (Internal Ref: ABC-QC-2026-0089)
+Date of Complaint: 30 July 2026
+Date of Incident: 28 July 2026
+
+TO: Quality Assurance Department
+    AIVOA Pharmaceutical Manufacturing Pvt. Ltd.
+
+SUBJECT: Foreign Matter Contamination — Metformin Hydrochloride API (IP/BP Grade)
+
+---
+
+1. COMPLAINANT DETAILS
+
+Company:   ABC Formulations Ltd.
+Contact:   Dr. Sunita Mehta, Head of Quality Control
+Email:     s.mehta@abcformulations.com
+Phone:     +91 22 6789 1235
+
+---
+
+2. PRODUCT DETAILS
+
+Product Name:     Metformin Hydrochloride Active Pharmaceutical Ingredient
+Grade:            IP / BP Grade
+Supplier:         AIVOA Pharmaceutical Manufacturing Pvt. Ltd.
+Batch / Lot No.:  MFH260712A
+Invoice No.:      INV-2026-04521
+Date of Manufacture: 25 June 2026
+Expiry Date:      Not specified on CoA
+Quantity Received: 25 kg in 1 HDPE Drum (Drum serial: D-00421)
+Date of Receipt:  22 July 2026
+
+---
+
+3. NATURE OF COMPLAINT
+
+During routine incoming quality control inspection of the above batch, our quality control analyst observed the presence of foreign dark particles intermixed within the API material inside the sealed HDPE drum.
+
+Description of Foreign Matter:
+- Appearance:   Small dark-coloured irregular particles (approximately 0.5 - 2 mm in size)
+- Distribution: Scattered throughout the material; not localised to one area of the drum
+- Quantity:     Estimated approximately 15-20 discrete particles visible upon first inspection
+- Drum condition: The HDPE drum seal was intact upon receipt; no evidence of damage in transit
+
+Our QC team immediately quarantined the drum and retained samples for our internal testing. We have NOT used any material from this batch in any of our manufacturing processes.
+
+---
+
+4. PHOTOGRAPHS / EVIDENCE
+
+Reference photographs of the foreign particles have been captured and are available upon request. Digital images will be shared separately via secure email.
+
+---
+
+5. IMPACT ASSESSMENT
+
+Given the nature of the contamination (foreign particulate matter in an API), we have:
+  a) Quarantined the entire 25 kg drum (1 HDPE Drum) with Batch MFH260712A
+  b) Placed a hold on all related processes pending resolution
+  c) Notified our Regulatory Affairs department
+
+We consider this a CRITICAL quality defect that poses an unacceptable risk to patient safety if the API were to be used in the manufacture of Metformin finished dosage forms.
+
+---
+
+6. REQUESTED ACTIONS
+
+We request that your Quality Assurance team:
+  1. Acknowledge this complaint within 2 business days
+  2. Investigate the source of the foreign particulate matter
+  3. Provide a preliminary root cause assessment within 10 business days
+  4. Advise on disposition of the contaminated batch
+  5. Provide a Corrective and Preventive Action (CAPA) report
+
+---
+
+7. REGULATORY NOTE
+
+This complaint may be notifiable to relevant regulatory authorities depending on the outcome of the investigation. We reserve the right to report accordingly.
+
+---
+
+Signed,
+
+Dr. Sunita Mehta
+Head of Quality Control
+ABC Formulations Ltd.
+Date: 30 July 2026
